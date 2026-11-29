@@ -12,7 +12,5 @@ namespace GabrielBook.Business.Services.IServices
         Task<Product> CreateProductAsync(Product product);
         Task DeleteProductAsync(int id);
         Task UpdateProductAsync(Product product);
-
-        Task<bool> IsProductNameUniqueAsync(string name, int? productId = null);
     }
 }

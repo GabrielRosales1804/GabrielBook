@@ -26,8 +26,7 @@
                     @foreach (var products in Model)
                     {
                         <tr>
-                            <td class="fw-medium" style="color: #1e293b;">@products.Name</td>
-                            <td><span class="badge bg-light text-dark border">@products.DisplayOrder</span></td>
+                            <td class="fw-medium" style="color: #1e293b;">@products.Title</td>
                             <td class="text-end">
                                 <a asp-action="Update" asp-route-id="@products.Id" class="btn btn-sm btn-outline-success me-1"><i class="bi bi-pencil-square me-1"></i>Edit</a>
                                 <a asp-action="Delete" asp-route-id="@products.Id" class="btn btn-sm btn-outline-danger"><i class="bi bi-trash me-1"></i>Delete</a>
