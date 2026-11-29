@@ -109,6 +109,112 @@ namespace GabrielBook.DataAccess.Migrations
                     b.HasIndex("CategoryId");
 
                     b.ToTable("Products");
+
+                    b.HasData(
+                        new
+                        {
+                            Id = 1,
+                            Author = "Alba Solver",
+                            CategoryId = 1,
+                            Description = "A thrilling adventure deep in the heart of an uncharted jungle, where ancient secrets and hidden treasures await those brave enough to seek them.",
+                            ISBN = "JNG7777770001",
+                            ListPrice = 45.0,
+                            Price = 40m,
+                            Price100 = 30m,
+                            Price50 = 35m,
+                            Title = "Store of the Jungle"
+                        },
+                        new
+                        {
+                            Id = 2,
+                            Author = "Bob Roarman",
+                            CategoryId = 3,
+                            Description = "An insightful exploration of wealth, ambition, and the relentless passage of time. A story that challenges what it truly means to be rich.",
+                            ISBN = "MNT8888880001",
+                            ListPrice = 55.0,
+                            Price = 50m,
+                            Price100 = 40m,
+                            Price50 = 45m,
+                            Title = "Money and Time"
+                        },
+                        new
+                        {
+                            Id = 3,
+                            Author = "Jessica Alban",
+                            CategoryId = 1,
+                            Description = "A mysterious tale set around a remote lake where strange occurrences lead a young detective to uncover a decades-old secret buried beneath the water.",
+                            ISBN = "LKE9999990001",
+                            ListPrice = 35.0,
+                            Price = 30m,
+                            Price100 = 25m,
+                            Price50 = 28m,
+                            Title = "Secret of the Lake"
+                        },
+                        new
+                        {
+                            Id = 4,
+                            Author = "Kristen Lober",
+                            CategoryId = 2,
+                            Description = "A captivating journey through the cosmos, blending science and imagination as humanity reaches beyond the stars for the very first time.",
+                            ISBN = "SPC1010100001",
+                            ListPrice = 65.0,
+                            Price = 60m,
+                            Price100 = 50m,
+                            Price50 = 55m,
+                            Title = "Moon and Planets"
+                        },
+                        new
+                        {
+                            Id = 5,
+                            Author = "Laura Goldberg",
+                            CategoryId = 3,
+                            Description = "At the edge of an ancient forest, dawn reveals more than just light. A poetic novel about renewal, loss, and the quiet strength found in nature.",
+                            ISBN = "FRD1111110001",
+                            ListPrice = 30.0,
+                            Price = 27m,
+                            Price100 = 20m,
+                            Price50 = 24m,
+                            Title = "Forest and Dawn"
+                        },
+                        new
+                        {
+                            Id = 6,
+                            Author = "Elara Vance",
+                            CategoryId = 1,
+                            Description = "Deep within a forgotten grove, the trees hold memories of those who came before. A hauntingly beautiful story of legacy and belonging.",
+                            ISBN = "WGR1212120001",
+                            ListPrice = 42.0,
+                            Price = 38m,
+                            Price100 = 30m,
+                            Price50 = 34m,
+                            Title = "The Whispering Grove"
+                        },
+                        new
+                        {
+                            Id = 7,
+                            Author = "Anya Ravenwood",
+                            CategoryId = 2,
+                            Description = "A brilliant cryptographer stumbles upon an ancient code that could rewrite history. But cracking it means confronting a conspiracy centuries in the making.",
+                            ISBN = "CIP1313130001",
+                            ListPrice = 50.0,
+                            Price = 45m,
+                            Price100 = 35m,
+                            Price50 = 40m,
+                            Title = "The Forgotten Cipher"
+                        },
+                        new
+                        {
+                            Id = 8,
+                            Author = "Elara Vance",
+                            CategoryId = 3,
+                            Description = "When silence falls over a once-thriving orchard, one woman returns to her childhood home to uncover the truth behind its abandonment and her family's past.",
+                            ISBN = "ORC1414140001",
+                            ListPrice = 38.0,
+                            Price = 34m,
+                            Price100 = 26m,
+                            Price50 = 30m,
+                            Title = "The Silent Orchard"
+                        });
                 });
 
             modelBuilder.Entity("GabrielBook.Models.Product", b =>
